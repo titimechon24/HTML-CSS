@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        p {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Términos y Condiciones</h1>
+    </header>
+    <main>
+
+
+        <div><a href="#contacto">CONTACTO</a></div>   <!--enlace a sección de la misma página-->
+        <div><a href="terminos_condiciones.html" download>DESCARGAR TÉRMINOS Y CONDICIONES</a></div> <!--descargar página-->
+        <div><a href="mailto:tunombre@gmail.com">CORREO</a></div>
+        <div><a href="tel:+56912121212">NÚMERO TELEFÓNICO</a></div>
+
+
+        <!--con el atributo rel="noopener", lo que hacemos es prohibir el acceso a windows opener, lo que a su vez provoca, que cuando abramos por medio de un enlace una página web externa en una nueva pestaña (target="_blank"), esta nueva pestaña no tenga la posibilidad de cambiar lo que el usuario visualiza en mi página, ni redireccionarnos a otra-->
+        <div><a href="https://www.youtube.com/@Filosofiaparalavida/videos" rel="noopener" target="_blank">BUEN CANAL DE YOUTUBE</a></div>
+
+
+        <!--rel="noreferrer", no tiene acceso a windows opener, ni a los encabezados (la página que fue abierta por medio del enlace mi web, no tiene la posibilidad de saber por medio de que página fue accedida)-->
+        <div><a href="https://www.youtube.com/@Filosofiaparalavida/videos" rel="noreferrer" target="_blank">BUEN CANAL DE YOUTUBE</a></div>
+
+
+        <!--nofollow ;
+        si una empresa grande con una web bien posicionada, permite que sus usuarios posteen enlaces, google supondrá que lo hizo la web, por lo que perderá "peso", en cambio, si le damos el valor "nofollow" al atributo "rel", los enlaces que se posteen en nuestra web, no tendrán relación directa con nosotros. Por lo que este atributo sirve para cuidar y controlar el posicionamiento SEO -->
+        <div><a href="https://www.youtube.com/@Filosofiaparalavida/videos" rel="nofollow" target="_blank">BUEN CANAL DE YOUTUBE</a></div>
+        
+        
+        <!--BUENA PRÁCTICA; la redundancia de los dos primeros es necesaria para navegadores antiguos-->
+        <div><a href="https://www.youtube.com/@Filosofiaparalavida/videos" rel="noopener noreferrer nofollow">BUEN CANAL DE YOUTUBE</a></div>
+
+
+
+
+
+        <h2>Introducción</h2>
+        <p>Bienvenido a nuestra página web. Al utilizar este sitio, aceptas cumplir con los siguientes términos y condiciones. Si no estás de acuerdo con alguno de ellos, por favor, no uses nuestro sitio. Este documento regula la relación entre el usuario y nuestra empresa, estableciendo las responsabilidades, derechos y limitaciones aplicables.</p>
+
+        <h2>Uso del sitio</h2>
+        <p>Este sitio web está destinado únicamente para fines informativos y personales. Está prohibido utilizarlo para actividades ilegales o no autorizadas. Los usuarios no deben intentar obtener acceso no autorizado a nuestras bases de datos, sistemas o información confidencial. Cualquier actividad que viole estas normas puede ser denunciada a las autoridades pertinentes.</p>
+
+        <h2>Propiedad intelectual</h2>
+        <p>Todos los contenidos de este sitio, incluidos textos, imágenes y gráficos, están protegidos por derechos de autor. No se permite su reproducción sin autorización previa. Esto incluye, pero no se limita, a marcas registradas, logotipos, y otros elementos de diseño que sean propiedad exclusiva de nuestra empresa.</p>
+
+        <h2>Limitación de responsabilidad</h2>
+        <p>No garantizamos que el sitio web esté libre de errores o que funcione sin interrupciones. No asumimos responsabilidad por daños directos, indirectos, incidentales o consecuentes que puedan surgir del uso del sitio o de la imposibilidad de usarlo. El usuario asume todos los riesgos asociados con la navegación en este sitio.</p>
+
+        <h2>Política de privacidad</h2>
+        <p>La información personal que los usuarios proporcionen será tratada conforme a nuestra política de privacidad, la cual puedes consultar en el enlace correspondiente dentro del sitio. Nos comprometemos a proteger tus datos personales de acuerdo con las leyes aplicables.</p>
+
+        <h2>Modificaciones</h2>
+        <p>Nos reservamos el derecho de modificar estos términos y condiciones en cualquier momento. Es responsabilidad del usuario revisar esta página periódicamente para mantenerse informado. Los cambios entrarán en vigor a partir de su publicación en esta sección.</p>
+
+        <h2>Jurisdicción</h2>
+        <p>Estos términos y condiciones se regirán e interpretarán de acuerdo con las leyes vigentes en el país donde operamos. Cualquier disputa relacionada será sometida exclusivamente a los tribunales de dicha jurisdicción.</p>
+
+        <h2 id="contacto">Contacto</h2>
+        <p>Si tienes preguntas sobre estos términos, puedes contactarnos a través del correo electrónico soporte@ejemplo.com. También puedes llamarnos al número de atención al cliente, disponible de lunes a viernes, de 9:00 a 18:00.</p>
+    </main>
+    <footer>
+        &copy; 2024 TuSitioWeb. Todos los derechos reservados.
+    </footer>
+</body>
+</html>

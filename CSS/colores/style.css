@@ -1,0 +1,33 @@
+.box{
+    width:100px;
+    height:100px;
+    margin:20px;
+}
+
+/*red (0-255), green (0-255), blue (0-255)*/
+.rgb{
+    background-color: rgb(218, 145, 145);
+}
+
+/*alpha; es la opacidad, 0-1, se puede declarar mediante decimal o porcentaje*/
+.rgba{
+    background-color: rgba(200, 150, 89, 0.8)
+}
+
+/*hexadecimal; 
+red, green and blue, cada color tiene dos valores (el primero es el que define el tono y el segundo define el sub-tono), donde a su vez, cada uno de estos, tiene 16 valores, estos son 0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f. Donde 0 es blanco, f el más claro y 1 el más oscuro.
+por ende, lo tres básicos tienen 256 combinaciones cada uno.
+*/
+.hexadecimal{
+    background-color: #0000ff;
+}
+
+/*cuando los dos valores son iguales, los defino como uno, ejemplo: #001122, podría ser: #012*/
+.hexadecimal_abreviado{
+    background-color: #00f;
+}
+
+/*alpha; 0-f. donde 0 es blanco y f deja el color igual*/
+.hexadecimal-alpha{
+    background-color: #159f
+}

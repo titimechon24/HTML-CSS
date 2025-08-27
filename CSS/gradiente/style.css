@@ -1,0 +1,56 @@
+body{
+    background-color:red;
+}
+
+h1{
+    margin:0;
+    color:white;
+    text-align:center;
+    padding: 20px;
+}
+
+div{
+    width: 200px;
+    height:200px;
+    margin:auto;
+    margin-bottom: 10px;
+    border-bottom: 3px solid black;
+    border-radius: 7px;;
+}
+
+
+/*variaciones*/
+.box_uno{
+    background-image: linear-gradient(black,transparent);
+}
+
+.box_dos{
+    background-image: linear-gradient(to right,black,transparent); 
+}
+
+.box_tres{
+    background-image: linear-gradient(to top,black,transparent); 
+}
+
+.box_cuatro{
+    background-image: linear-gradient(black,transparent, black); 
+}
+
+.box_cinco{
+    background-image: linear-gradient(black,transparent,green);
+}
+
+.box_seis{
+    background-image: linear-gradient(transparent 90%,black); 
+}
+
+
+
+.box_siete{
+    background-image: radial-gradient(transparent,black); 
+}
+
+.box_ocho{
+    background-image: conic-gradient(transparent,black); 
+}
+

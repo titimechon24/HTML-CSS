@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>select y datalist</title>
+</head>
+<body>
+
+    <form>
+
+        <div class="caja_div">
+            <!--SELECT Y OPTION
+            
+            Solo el VALOR de los atributos:
+            * name de la etiqueta <select>
+            * value de la etiqueta <option>, de la opción elegida por el usuario 
+            se envían al servidor, mientras que el contenido de la etiqueta (texto visible para el usuario (por ejemplo, "manzana")) no se envía. -->
+
+            <select name="tipo_de_usuario">
+                <option value="usuario1">manzana</option>
+                <option value="usuario2">piña</option>
+                <option value="usuario3">guindas</option>
+            </select>
+
+        </div>
+
+        <div class="caja_div">
+            <!--DATALIST Y OPTION
+            
+            La etiqueta <datalist> proporciona una lista de opciones sugeridas para el <input>. 
+            Para vincularlas, debe coincidir:
+            * el atributo "list" de la etiqueta <input>
+            * el atributo "id" de la etiqueta <datalist>
+            
+            en este caso:
+            Si el usuario selecciona la opción "Soy Dalto", al enviar el formulario, el servidor recibirá el dato en el formato:
+            referente = Soy Dalto
+            "referente" es el valor del atributo "name" de la etiqueta <input>
+            "Soy Dalto" es el valor seleccionado de las opciones del contenido del elemento <datalist>. 
+            el contenido de la etiquetas <option> ("una breve descripción") no se envía.-->
+
+            <input list="referente_conector" name="referente">
+            <datalist id="referente_conector">
+                <option value="Soy Dalto">una breve descripción</option>
+                <option value="Empresa">una breve descripción</option>
+                <option value="Institución de estudios">una breve descripción</option>
+            </datalist>
+
+        </div>
+
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

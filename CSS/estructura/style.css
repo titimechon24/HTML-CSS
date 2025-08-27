@@ -1,0 +1,11 @@
+/*Reglas CSS: selector y un bloque de declaraciones.*/
+
+
+h1 {
+  color: blue;
+  font-size: 24px;
+}
+/*
+Selector: h1 indica a qué elemento se aplican los estilos (en este caso, todos los elementos <h1>).
+Bloque de declaraciones: El contenido entre { } que define los estilos. Cada declaración dentro del bloque tiene una propiedad y un valor.
+*/

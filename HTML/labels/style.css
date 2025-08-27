@@ -1,0 +1,57 @@
+body{
+    margin:0;
+    font-family: sans-serif;
+    color: #bbb;
+    background-color: #222;
+}
+
+.formulario{
+    background-color: transparent;
+    padding: 20px 0; /*arriba/abajo y derecha/izquierda*/
+    max-width:500px;
+    margin:auto;
+    box-shadow: 0px 0px 35px #3335;
+    margin-top:50px;
+    font-size: 16px;
+    border-radius:15px;
+}
+
+.titulo{
+    text-align: center;
+    margin:auto; 
+    margin-bottom:10px;
+    font-weight:100;
+    font-size:1.3em;
+    padding:10px;
+}
+
+.cajas{
+    padding: 6px 20px; /*arriba/abajo e izquierda/derecha*/
+}
+
+.ingreso_texto, textarea{
+    width:100%;
+    box-sizing: border-box;
+    padding: 6px 8px; /*arriba/abajo e izquierda/derecha*/
+    border:none;
+    border-left: 2px solid #bbb;
+    border-top-left-radius:2px;
+    box-shadow: 0px 0px 5px #3335;
+    background-color:transparent;
+    color: #bbb;
+}
+
+textarea{
+    resize: none;
+    font-family: sans-serif;
+}
+
+label{  /*elemento en línea, lo que impide manipular el margin tan facilmente*/
+    font-size: 0.8em;
+    line-height: 2;   
+}
+
+.checkbox{
+    width:auto;
+    height:10px;
+}

@@ -1,0 +1,13 @@
+details{
+    border: 1px solid #000;
+}
+
+summary{
+    background-color: #f0f;
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+p{
+    padding: 10px;
+}

@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+}
+
+
+div{
+    background-color: aquamarine;
+    width:380px;
+    margin: auto;
+    margin-top: 20px;
+    text-align: center;
+    border-top: 8px solid darkmagenta;
+    border-radius:10px;
+    background-image: linear-gradient(black, transparent);
+    padding: 10px;
+    box-sizing:border-box;
+    box-shadow: 0 0 40px 0 aquamarine;
+}
+
+.nombre{
+
+    margin:auto;
+    margin-top:10px;
+    color:aquamarine;
+}
+
+img{
+    filter: drop-shadow(0px 0px 40px #000f);
+}
+
+.contenidos{
+
+    margin:auto;
+    margin-bottom: 15px;
+}
+
+.argumentos{
+    border-style: solid;
+    border-radius:10px;
+    width: 350px;
+    margin:auto;
+    margin-bottom:10px;
+
+}

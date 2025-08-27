@@ -1,0 +1,25 @@
+td, th{
+    border:1px solid #000;
+    font-family: sans-serif;
+}
+
+th{
+    text-transform: capitalize;
+}
+
+table{
+    width:50%;
+    border-spacing: 20px 5px; /*espacio entre celdas, primer argumento define espaciado horizontal (entre columnas), segundo argumento define espaciado vertical (entre filas).
+    si solo se entrega un argumento este funciona para ambos espaciados.
+    la propiedad border-spacing, solo funcionará si el valor de border-collapse es "separate" (valor por defecto)*/
+    
+}
+
+.celdascolapsadas{
+    border-collapse: collapse;
+}
+
+.subrayado{
+    text-decoration: underline;
+    font-style: italic;
+}

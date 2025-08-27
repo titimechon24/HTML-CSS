@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Text area</title>
+</head>
+<body>
+    <form>
+        <h2>Formulario de contacto</h2>
+
+
+
+
+        <!--atributos adicionales semejantes con formularios; name, placeholder, required-->
+        <!--para semántica y como fallback al css-->
+            <!--rows; cantidad de líneas, si se sobrepasa esta cantidad, se aplicará scroll-->
+            <!--cols; define el ancho del área de texto en términos de caracteres visibles por línea-->
+        <div>
+            <textarea maxlength="1000" rows="7" cols="10"></textarea>
+        </div>
+
+
+        <!--atributos booleanos: no necesitan indicaciones de valor, si lo ponemos es True, sino (por defecto), False-->
+        <div>
+            <!--se puede hacer focus y la información de este campo se enviará al servidor-->
+            <textarea readonly>solo lectura, nada más</textarea>
+        </div>
+        <div>
+            <!--no se puede hacer focus y la información de este campo no se enviará al servidor-->
+            <textarea disabled>solo lectura, nada más</textarea>
+        </div>
+
+
+
+
+
+
+    </form>
+</body>
+</html>

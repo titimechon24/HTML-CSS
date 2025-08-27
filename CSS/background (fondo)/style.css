@@ -1,0 +1,84 @@
+body{
+    background-color: green;
+}
+
+div{
+    width: 250px;
+    height: 300px;
+    margin: 20px;
+    
+}
+
+
+
+
+.box_independiente_uno{
+
+    background-color: transparent;
+    /*el fondo de este elemento es una imagen, pero sigue siendo una caja*/
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s");  
+    /*hace que la imagen quepa de ancho en la caja*/
+    background-size: 100%; /*la medida menor será la que valdrá 100%, ya sea ancho o alto. En este caso, 100% = 250px*/
+    background-position: bottom; /*desliza la imagen, hacia la posición indicada, opciones; bottom, top, right, left y center*/
+}
+
+.box_independiente_dos{
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s");
+    background-size: 300px;
+}
+
+.box_independiente_tres{
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s");
+    background-size: cover; /*La imagen de fondo se escala proporcionalmente hasta que uno de sus lados (ancho o alto) llene completamente el contenedor. Si la imagen es más pequeña que el contenedor, se ampliará; si es más grande, se reducirá.*/
+}
+
+.box_independiente_cuatro{
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s");
+    background-size: contain; /*hace que la imagen quepa completamente (y no solo de ancho) en la caja*/
+}
+
+.box_independiente_cinco{
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s");
+    background-size: contain;
+    background-position: 10px -15px; 
+    /*(en ambos casos si la unidad de medida es negativa, el desliz es hacia el lado contrario) 
+    1er argumento: desliz hacia la derecha
+    2do argumento: desliz hacia abajo*/
+}
+
+
+
+
+.box_uno{
+    margin:auto;
+
+
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s") center  / cover fixed #f3a;
+
+    /*lo mismo  que hacer esto:
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDZQu-6rYvD0XN6lgopU0FlC4GY79g7507g&s");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed; ----> hacer scroll en una imagen 
+    background-color: #f3a; */
+}
+
+.box_dos_opaco{
+    height:100%;
+    width:100%;
+    margin:0;
+    
+    background-color: #000a;
+}
+
+h2{
+    padding:20px;
+    text-align:center;
+    color: white;
+}

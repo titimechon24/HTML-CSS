@@ -1,0 +1,21 @@
+h2{
+    background-color:brown;
+    width: 10%;
+}
+
+form{ /*form será de alto, lo que input sea*/
+    background-color:aqua;
+    width: 80%; /*esto se hace con las versiones móviles*/
+    height:500px;
+}
+
+
+p{
+    background-color: rgb(157, 30, 189);
+    width: 30%;
+}
+
+input{
+    background-color: rgb(214, 226, 43);
+    height: 50px;
+}

@@ -1,0 +1,33 @@
+/*para tipografía en general*/
+
+
+/* 1rem, vale lo mismo que el font-size del elemento raiz */
+
+/*elemento raiz*/
+html{
+    font-size: 20px; /*si no definimos el elemento raiz, el navegador le asigna por defecto un tamaño de 16px*/
+}
+
+
+div{
+    background-color: #ededed;
+    padding: 20px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+}
+
+h1{
+    margin:0;
+    font-size: 22px;
+}
+
+span{
+    color:#999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+p{
+    color: #555;
+    font-size: 1rem;  /* 1rem = 20px */
+}

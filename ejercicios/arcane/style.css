@@ -1,0 +1,151 @@
+body{
+    margin:0;
+    font-size: 10px;
+    background-color: #05676e;
+    font-family: sans-serif;
+}
+
+form{
+    border: 1px solid #ebc288;
+    border-radius: 8px;
+    width: 40vw;
+    min-width: 330px;
+    max-width: 500px;
+    background-color: #ebc288;
+    margin: auto;
+    margin-top: 20px;
+}
+
+div{
+    box-sizing: border-box;
+    padding: 20px 15px 0 15px;
+
+}
+
+input,textarea{
+    width: 100%;
+    box-sizing: border-box;
+    margin:6px 0 0 0;
+    border-radius: 4px;
+    border: none;
+    padding: 5px;
+}
+
+label, textarea, input,a{
+    font-size: 1.1rem;
+    font-family: sans-serif;
+}
+
+.terminos_y_condiciones{
+    width: auto;
+    box-shadow: none;
+}
+
+h2{
+    font-size: 1.4rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.subrayado{
+    text-decoration:none;
+    font-style: italic;
+    text-transform: lowercase;
+    font-weight:700;
+}
+
+.boton_enviar{
+    box-sizing: border-box;
+    padding: 15px 0 0 0;
+    border: none;
+    padding: 30px 41.91045% 25px 41.91045%;
+}
+
+.elemento_button{
+    box-sizing: content-box;
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #000;
+    color: #000;
+}
+
+.nombre_usuario{
+    padding-top:10px;
+}
+
+textarea{
+    resize: none;
+
+}
+
+header{
+    background-color: #000;
+    height: 40vh;
+    padding: 20px;
+    padding-bottom: 0;
+}
+
+.imagen-arcane{
+    background: url('../../img/Arcane-Jinx-lore-en-el-lol.jpg') no-repeat 30px -80px fixed content-box ;
+    height: 80%;
+    width: 80%;
+    margin:auto;
+    padding: 0;
+    border-radius: 15px;
+}
+
+.sombreado{
+    background: #0005 content-box;
+    height: 100%;
+    width: 100%;
+    margin:0;
+    padding:0;
+}
+
+h1{
+    text-align:center;
+    color: #ebc288;
+    padding: 80px;
+    text-transform: capitalize;
+    text-decoration: underline;
+    font-size: 2rem;
+}
+
+footer{
+    padding: 20px;
+    background-image: linear-gradient(#4d1d4d 40%, #000);
+    margin-top: 30px;
+}
+
+.contacto_telefono, .contacto_mail{
+    text-decoration: none;
+    color:#fff;
+    font-style:italic;
+}
+
+li{
+    padding-top:15px;
+}
+
+details{
+    font-size: 1.1rem;
+}
+
+.preguntas_frecuentes{
+    padding: 5px;
+}
+
+summary{
+    margin-bottom: 15px;
+}
+
+legend{
+    font-size: 1.4rem;
+
+}
+
+fieldset{
+    padding-top: 15px;
+    padding-bottom: 3px;
+    border-radius: 15px;
+}

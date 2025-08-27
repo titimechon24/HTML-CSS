@@ -1,0 +1,25 @@
+@font-face {
+    font-family: "juan_locardo";
+    src: url('static/Montserrat-LightItalic.ttf') format('truetype');  /*format tiene el nombre del formato*/
+    font-weight: 200;
+}
+
+@font-face {
+    font-family: 'juan_locardo';
+    src: url('static/Montserrat-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'juan_locardo';
+    src: url('static/Montserrat-ExtraBoldItalic.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'juan_locardo';
+    src: url('static/Montserrat-Black.ttf') format('truetype');
+    font-weight:900;
+}
+
+/*se recomienda que el nombre que le coloquemos a la tipografía sea el de la tipografía original (en este caso, el nombre debería ser montserrat y no juan_locardo)*/

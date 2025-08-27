@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>videos y audio</title>
+</head>
+<body>
+    
+
+    <!--poster; mientras el video está en proceso de carga o antes de que el usuario decida reproducirlo, el usuario pueda visualizar una imagen-->
+    <video controls loop autoplay muted poster="../../../img/maxresdefault.jpg" >
+        <!--Usar <source> es ideal cuando se quieren proporcionar múltiples formatos para asegurar la compatibilidad con distintos navegadores-->
+        <!--Si el navegador no soporta el formato video/mp4, pasa al siguiente formato, video/webm, y así sucesivamente, sin necesidad de descargar cada archivo para probarlo. Esto reduce el consumo de ancho de banda y acelera la reproducción del contenido.-->
+        <source src="../../../video/1.-ETL DIM PRODUCTO.mp4" type="video/mp4">
+        <source src="../../../video/1.-ETL DIM PRODUCTO.ogg" type="video/ogg">
+        tu navegador no soporta video, lo más probable es que sea muy antiguo
+    </video>
+
+
+
+    <!--el archivo que se le da a la etiqueta audio, debe ser un audio, para temas de carga-->
+    <audio controls autoplay muted >
+        <source src="../../../video/1.-ETL DIM PRODUCTO.mp3" type="audio/mpeg">
+        <source src="../../../video/1.-ETL DIM PRODUCTO.flac" type="audio/flac">
+    </audio>
+
+
+
+</body>
+</html>

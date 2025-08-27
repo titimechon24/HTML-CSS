@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>label</title>
+</head>
+<body>
+    
+
+    <form class="formulario">
+
+        <h2 class="titulo">Formulario de contacto</h2>
+
+        <div class="cajas">
+            <!--el valor del atributo "for" debe ser el mismo que el valor del atributo "id", esto es para cuando se clica el label, se haga focus al input-->
+            <label for="nombre">Nombre</label> 
+            <input id="nombre" class="ingreso_texto" type="text" placeholder="Héctor" name="nombre_usuario" required>
+        </div>
+
+        <div class="cajas">
+            <!--también se puede hacer de esta manera-->
+            <label>email
+            <input class="ingreso_texto" type="email" placeholder="correo@gmail.com" name="correo_usuario" required>
+            </label>
+        </div>
+
+        <div class="cajas">
+            <label for="mensaje">mensaje</label>
+            <textarea id="mensaje" maxlength="140" rows="8" placeholder="ingresa texto"></textarea>
+        </div>
+
+        <div class="cajas">
+            
+            <label>Acepto los términos y condiciones
+            <input class="checkbox" type="checkbox" required>
+            </label>
+        </div>
+
+    </form>
+
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TABLAS</title>
+</head>
+<body>
+    
+<!--la buena práctica es que cada columna o cada fila tenga la misma cantidad de celdas.
+Por eso, en la última fila, la columna dos se expande a la tres, simulando dos celdas.
+laas tablas se pueden copiar y pegar en correo-->
+
+
+    <!--DATOS TABULARES-->
+    <table>
+
+        <thead> <!--SEMÁNTICA Y SEO-->
+            <tr>
+                <th>fruta</th> <!--table header: encabezados-->
+                <th>kilo</th>
+                <th>valor</th>
+            </tr>
+        </thead>
+
+        <tbody> <!--SEMÁNTICA Y SEO-->
+            <tr> <!-- table rows: FILAS-->
+                <td>manzana</td> <!--CELDAS-->
+                <td>1</td>
+                <td>$1.000</td>
+            </tr>
+            <tr> 
+                <td>piña</td>
+                <td>3</td>
+                <td>$5.000</td>
+            </tr>
+        </tbody>
+
+        <tfoot> <!--SEMÁNTICA Y SEO-->
+            <tr>
+                <th class="subrayado">total</th>
+                <td colspan="2">$6.000</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <table class="celdascolapsadas">
+
+        <thead>
+            <tr>
+                <th>fruta</th> 
+                <th>kilo</th>
+                <th>valor</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr> 
+                <td>manzana</td> 
+                <td>1</td>
+                <td>$1.000</td>
+            </tr>
+            <tr> 
+                <td>piña</td>
+                <td>3</td>
+                <td>$5.000</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th class="subrayado">total</th>
+                <td colspan="2">$6.000</td>
+            </tr>
+        </tfoot>
+    
+    </table>
+
+
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+h2{
+    background-color: aqua;
+    padding: 20px 0 30px 30px; /*también se puede hacer de esta forma, indicando el relleno de cada dirección, en el sentido de las agujas del reloj, partiendo desde arriba, luego derecha, abajo e izquierda.
+    sería lo mismo que escribir esto:
+    padding-top: 20px;
+    padding-right: 0;
+    padding-bottom: 30px;
+    padding-left: 30px; */
+}
+
+
+.formulario{
+    background-color: brown;
+    padding-top: 20px; /*relleno hacia arriba*/
+    padding-bottom: 30px; /*relleno hacia abajo*/
+    padding-left: 300px;
+}
+
+.inputs{
+    background: rgb(0, 255, 213);
+    padding: 20px; /*relleno en todas las dirrecciones (arriba, abajo, izquierda, derecha*/
+}
+
+
+.formulario_submit{
+    width: 50%;
+    background: blue;
+}
+
+
+p{
+    background-color: blueviolet;
+    padding: 20px 30px; /*definiendo 20px (arriba y abajo) 30px (izquierda y derecha)*/
+}

@@ -1,0 +1,61 @@
+body{
+    margin:0;
+    font-family: sans-serif;
+    color: #eee;
+    background-color: #222;
+}
+
+form{
+    background-color: transparent;
+    padding: 20px 0;
+    max-width: 500px;
+    margin:auto;
+    box-shadow: 0px 0px 35px #3334;
+    margin-top: 50px;
+    font-size: 16px;
+}
+
+h2{
+    text-align:center;
+    margin:auto;  
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-size: 1.3em;
+    padding:10px;
+}
+
+div{
+    padding: 6px 20px;
+}
+
+input, textarea{ /*dos elementos de html, tienen las mismas propiedades*/
+    width:100%;
+    box-sizing:border-box;
+    padding: 6px 8px;
+    border: none;
+    border-left: 2px solid #999;
+    border-top-left-radius: 2px;
+    box-shadow: 0px 0px 15px #0001;
+    background-color: transparent;
+    color: #eee;
+}
+
+
+textarea{
+    min-width: 100%; /*ancho mínimo*/
+    min-height:100px; /*alto mínimo*/
+    max-height:200px; /*alto máximo*/
+
+    /*solo se mueve en la dirección indicada*/
+    resize:both;
+    resize: none;
+    resize: horizontal;
+    resize: vertical;
+   
+    /*tipografía por defecto, por ende, debemos indicarle la que deseamos*/
+    font-family: sans-serif;
+
+    /*se ajusta según la cantidad de texto que ingresemos, (aún no está disponible)*/
+    /*form-sizing: content;*/
+}

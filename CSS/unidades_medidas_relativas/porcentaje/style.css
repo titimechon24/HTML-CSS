@@ -1,0 +1,29 @@
+div{
+    background-color: #ededed;
+    font-family: sans-serif;
+    border-left: 6px solid #999;
+    width: 400px;
+    font-size: 200px;
+}
+
+
+/*con respecto al contenedor padre, en este caso es div: */
+h1{
+    margin-bottom: 100%; /*porcentaje se basa en el ANCHO del contenedor padre (400px), no en su altura*/
+    margin-left: 50%;   /*50% = 200px, ya que la anchura en div es de 400px*/
+    font-size: 10%; /*10% = 20px, ya que el tamaño de la fuente en div es de 200px*/       /*mala práctica utilizar esta unidad de medida para tamaño de fuente*/
+}
+
+span{
+    color:#999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+p{
+    color: #555;
+    background-color: #f00;
+    margin: 0;
+    width: 200px;
+    font-size: 14px;
+}

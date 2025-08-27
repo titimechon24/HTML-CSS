@@ -1,0 +1,6 @@
+.creacion_tipografia {
+    color: midnightblue;
+    font-family: juan_locardo;
+    font-weight: 700;/*la categoría de la fuente que más se aproxime al número que se declaró aquí, será la seleccionada*/
+    font-style:unset; /*si el font-style no se declara, sigue la instrucción del archivo en el que se desarrolló la tipografía*/
+}

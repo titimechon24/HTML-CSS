@@ -1,0 +1,38 @@
+/*para tipografía en general*/
+
+
+
+/* 1em, vale lo mismo que el font-size del contenedor padre*/
+/*si el contenedor padre, no tiene definido el font-size, entonces busca en contenedores superiores, hasta que encuentra uno*/
+/*en caso de no encontrar un font-size, utiliza el por defecto dado por el navegador (16px)*/
+
+/*contenedor padre de div*/
+body{
+    font-size: 20px;
+}
+
+/*contenedor padre*/
+div{
+    background-color: #ededed;
+    padding: 20px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    font-size: 20px;   /*base para los EM, de los contenedores hijos*/
+}
+
+/*contenedores hijos*/
+h1{
+    margin:0;
+    font-size: 1.1em;  /* 1.1em = 22px */
+}
+
+span{
+    color:#999;
+    font-size: 0.8em;   /* 0.8em = 16px */
+    font-weight: 100;
+}
+
+p{
+    color: #555;
+    font-size: 0.85em;  /* 0.85em = 17px */
+}

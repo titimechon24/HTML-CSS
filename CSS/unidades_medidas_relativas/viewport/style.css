@@ -1,0 +1,38 @@
+body{
+    font-size: 40px;
+}
+
+div{
+    background-color: #ededed;
+    padding: 20px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    font-size: 20px;
+/*se adapta al tamaño de la ventana, ya sea cuando está minimizada o maximizada, en base a un porcentaje*/
+    width: 80vw; /*viewport width*/
+    height: 80vh; /*viewport height*/
+    margin: 0;
+    box-sizing: border-box;
+    margin:auto;
+
+/* 1vmax = 1vw(view-width) o 1vh(view-height) (dependiendo de cual sea mayor en píxeles) */
+/* 1vmin = 1vw(view-width) o 1vh(view-height) (dependiendo de cual sea menor en píxeles) */
+    margin-top: 10vmin;
+}
+
+h1{
+    margin: 0;
+    font-size: 23px;
+    background-color: #f00;
+}
+
+span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+p{
+    color: #555;
+    font-size: 1em;
+}

@@ -1,0 +1,36 @@
+body{
+    margin:0;
+}
+
+.box{
+    background-color: blue;
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+}
+
+.box_uno{
+    background-color: aqua;
+    height: 150px;
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+.box_dos{
+    background-color: aqua;
+    height: 150px;
+    width: 150px;
+    margin-top: 50px;
+}
+
+.box_tres{
+    background: red;
+    height: 100px;
+    width: 100px;
+    margin: auto; /*centra el contenido de manera horizontal*/
+}
+
+/*margin-collapse: el margen más grande desde un punto de vista vertical (arriba y abajo), se superpone a los más pequeños.
+
+ejemplo: de arriba hacia abajo; tengo un primer div que su margen inferior mide 30px y tengo un segundo div que su margen superior mide 20px.
+lo que sucederá, es que el margen de abajo del primer div, se superpondrá al margen de arriba del segundo div, debido a que el primer div tiene más píxeles, en comparación con el segundo, por lo que es más grande. 

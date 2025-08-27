@@ -1,0 +1,27 @@
+body{
+    margin:0;
+}
+
+.box{
+    width:100px;
+    height:100px;
+    background-color:red;
+    margin:10px;
+}
+
+
+/*con content-box lo que hacemos es ir sumando los pixeles de padding y border al contenido (height y width)*/
+.box-default{
+    box-sizing: content-box; /*configuración por defecto*/
+
+    padding:25px;
+    border:10px solid black;
+}
+
+/*con border-box lo que hacemos es utilizar las medidas de width y height para incluir tanto el contenido, padding y border dentro de estas*/
+.box-new{
+    box-sizing: border-box;
+
+    padding:25px;
+    border: 10px solid black;
+}
