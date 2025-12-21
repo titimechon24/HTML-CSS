@@ -3,7 +3,20 @@ p {
     font-family: 'Courier New', Courier, monospace;  /*la fuente escogida se puede sin comillas, pero una buena práctica es hacerlo, la otra buena práctica, es poner fuentes de reemplazo en caso de que algo pase (como que no sean soportadas por el navegador), estas fuentes adicionales, se ponen separadas por comas*/
     font-style:italic; /*nivel de inclinación del texto*/
     font-size: 7px; /*tamaño de la letra*/
-    font-weight: 900; /*grosor de la fuente, puedo ocupar bold(700) o bolder(busca el siguiente escalón de grosor) en vez de un número. cada familia tipográfica tiene unos grosores predeterminados, por ejemplo, courier new tiene un primer grosor que va desde 100-500 y un segundo que va desde 600-900*/
+    font-weight: 900; 
+    /* 
+   Grosor de la fuente.
+   También se puede usar:
+   - bold → equivale normalmente a 700. No garantiza que exista un peso mayor si la fuente no lo incluye.
+   - bolder → aumenta un nivel de grosor dependiendo del font-weight heredado del elemento padre.
+
+   Cada familia tipográfica define un conjunto limitado de pesos (font-weight).
+   Por ejemplo, Courier New solo dispone de 400 (Regular) y 700 (Bold).
+   Si se solicita un peso no disponible (ej. 300 o 900), el navegador
+   utiliza el peso más cercano disponible.
+
+   CSS permite 100–900, pero la fuente decide cuáles existen realmente.
+*/
     text-align:start; /*right,center,left hacía que lado se alinea el texto. si escribes de izquierda a derecha, start alineará el texto a la izquierda, mientras que end, alineará el texto a la derecha. justify, cada linea empiece y termine en el mismo punto (dentro de lo posible), esta funcionalidad juega con los espacios entre las palabras*/
     text-decoration:underline; /*line-through, subraya en medio del texto, underline, subraya por debajo del texto, overline, subraya por encima del texto, none, quita el subrayado*/
     line-height: 1.5; /*espacio entre líneas*/
